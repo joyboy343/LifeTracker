@@ -1,4 +1,4 @@
-# ⚡ R2D2 — Layer 6
+# ⚡ Lifetracker
 
 Your complete life OS: habits, academics, workout (1RM), body, nutrition, goals,
 self-care, recovery, discipline, mood, pomodoro, supplements, schedule/exams,
