@@ -1,0 +1,25 @@
+{
+  "name": "R2D2",
+  "short_name": "R2D2",
+  "description": "All-in-one life OS — habits, fitness, academics, AI coaching",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07080a",
+  "theme_color": "#f59e0b",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["health", "fitness", "productivity", "lifestyle"],
+  "shortcuts": [
+    { "name": "Dashboard",   "url": "/", "description": "Command center" },
+    { "name": "Habits",      "url": "/?page=habits" },
+    { "name": "Workout",     "url": "/?page=workout" },
+    { "name": "AI Coach",    "url": "/?page=aiCoach" }
+  ]
+}
